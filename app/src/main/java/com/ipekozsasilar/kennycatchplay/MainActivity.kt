@@ -64,7 +64,7 @@ class MainActivity : AppCompatActivity() {
         isAnimation=false
         binding.imageId.clearAnimation()
         var alert=AlertDialog.Builder(this@MainActivity)
-        alert.setTitle("oyunu tekrar etmek kıstermısınız")
+        alert.setTitle("oyunu tekrar etmek istermisiniz")
         alert.setCancelable(false)
         alert.setPositiveButton("yes",object: DialogInterface.OnClickListener{
             override fun onClick(dialog: DialogInterface?, which: Int) {
