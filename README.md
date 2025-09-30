@@ -5,8 +5,8 @@
 ## 📱 Screenshots
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/gameplay-screenshot-1" alt="Gameplay Screenshot 1" width="300"/>
-  <img src="https://github.com/user-attachments/assets/gameplay-screenshot-2" alt="Gameplay Screenshot 2" width="300"/>
+  <img width="360" height="808" alt="Image" src="https://github.com/user-attachments/assets/42fddf9a-2823-42b9-9397-14d5d2bcb31f" />
+  <img width="368" height="808" alt="Image" src="https://github.com/user-attachments/assets/ede87f06-f9dd-4114-a351-f64b87beca36" />
 </div>
 
 *Gameplay screenshots showing Kenny in action and game over dialog*
